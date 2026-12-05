@@ -192,7 +192,7 @@ async function request(context: IExecuteFunctions, endpoint: string, body: IData
 export class QwenImage implements INodeType {
   description: INodeTypeDescription = {
     displayName: 'Qwen Image', name: 'qwenImage',
-    icon: { light: 'file:icon.svg', dark: 'file:icon.dark.svg' },
+    icon: { light: 'file:icon.png', dark: 'file:icon.dark.png' },
     group: ['transform'], version: 1,
     subtitle: '={{$parameter["operation"] + ": " + $parameter["resource"]}}',
     description: 'Generate or edit Qwen Image pictures and retrieve the same task until it finishes',
