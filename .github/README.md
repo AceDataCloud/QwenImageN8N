@@ -24,8 +24,6 @@ Sign in to Applications and copy the API key from the General Application card.
 
 ![Copy a key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/QwenImageDify/451358bb459ab3e601d729e07438d145d5915da1/_assets/tutorial/get-api-key-en.png)
 
-![Create a separate key](https://raw.githubusercontent.com/AceDataCloud/QwenImageDify/451358bb459ab3e601d729e07438d145d5915da1/_assets/tutorial/create-api-key-en.png)
-
 Copy only the application API token. Do not include **Bearer**, quotes, or a platform management token, and never put the token into a prompt or exported workflow.
 
 ## 3. Save the credential in n8n
